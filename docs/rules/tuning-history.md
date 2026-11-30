@@ -2,7 +2,7 @@
 
 In game design terms this is the **combat system design and number tuning** record (系统策划 / 数值策划): every rule and number of research mode, how it changed from version to version, who proposed it and why. It complements [../iterations.md](../iterations.md) (what playtesting showed) and [../decisions.md](../decisions.md) (dated decisions). Full rules of a single version: `rules-vN.md` in this folder.
 
-Who proposed it: **A** = my own idea, **C** = a suggestion I accepted during development, **A+C** = worked out together during development. All in the first round of tuning unless noted. Playable builds of every version are archived locally in `Builds/archive/` (rebuilt from the Git tags).
+All in the first round of tuning unless noted. Playable builds of every version are archived locally in `Builds/archive/` (rebuilt from the Git tags).
 
 ## 1. Parameters by version
 
@@ -30,32 +30,32 @@ Who proposed it: **A** = my own idea, **C** = a suggestion I accepted during dev
 
 ## 2. Where each rule came from
 
-| Rule | Proposed by | Reasoning at the time |
-|---|---|---|
-| Remove breathing; Space = guard, left mouse = attack | A | Focus the prototype on parrying |
-| Only the precise window varies; reward fixed | A+C | The research question is about the window |
-| Guard active at once on press (no start-up), like Sekiro | A | Mashing and timing should feel like Sekiro |
-| Guard lasts 0.5 s | A (value), C (adopted) | Example value given by me |
-| Precise also counts shortly after impact | A | "Pressing just after it arrives should still count" |
-| Symmetric half-window ±30 / ±60 / ±120 ms as the three levels | C | Clean signed-offset analysis; frame-safe at 165 Hz; to be checked in pilot play |
-| Cooldown 0.5 s after guard (v1) | C | Stop mashing from covering every impact; I agreed |
-| Sekiro-like shrinking window for repeated presses (v2) | A (idea, from Sekiro), C (factors) | I asked how Sekiro handles mashing in combos; Fextralife: window shrinks with recent presses to 0 frames, reset after 30 frames or a successful deflect, no amounts given; the factors were chosen during development |
-| Big background disc becomes the enemy's health bar | A | Reuse an existing visual instead of new UI |
-| Triangle with 3 × 10 energy slots; energy is also health; grey body = last point of health | A | Saves UI work; attacking costs defence. A square (40) or pentagon (50) was mentioned as acceptable |
-| Energy +10 precise, 0 normal, −5 hit, start 10 | A | So that one precise parry is enough to attack once (v1). Earlier ideas: +1 normal / +3 or +5 precise |
-| Charged attack 2 s minimum, 3 s full, full groups of 10 | A | Not "cheap"; a turn between defence and offence like Sekiro / *Nine Sols* |
-| Charging display: slots light one by one, a complete group glows brighter | A | Described in detail by me; implemented as described |
-| Hit interrupts the charge; must release before charging again | A | — |
-| Stagger about 3 s after a precise parry | A | Wind-ups are 1–2 s, so 3 s is enough time to attack |
-| Keep the original 2 s / 1 s wind-ups; use both arrow and sword | A | Less work than shortening wind-ups; the two wind-ups give "fast and slow" attacks |
-| Wind-up must be shorter than the gap between attacks | C | Otherwise the next attack is already in flight when the stagger starts |
-| Death starts a new life; block ends after a fixed number of attacks | C, agreed by A | Ending at death would give little data in the narrow condition |
-| Slow, still visible rotation of the player shape | A (12°/s chosen by C) | Keep the original's moving element without a fake beat |
-| Random attacks, not fixed sequences | A | "Like an exam with the same questions every year": a fixed sequence would be memorised |
-| Combo strings, random intervals, stagger only after a perfect string (v2) | C after my v1 feedback | v1: mostly waiting, nearly every parry precise |
-| Strings of 2–6 hits; precise +2 (v3) | A | v2 still comfortable; +5 too generous |
-| Shorter particles (v4) | A (problem), C (values) | Particles piled up and got in the way of judging timing |
-| Stagger needs a string of at least 2 hits | C | Found in an automated test: single-hit strings brought back the waiting |
+| Rule | Reasoning at the time |
+|---|---|
+| Remove breathing; Space = guard, left mouse = attack | Focus the prototype on parrying |
+| Only the precise window varies; reward fixed | The research question is about the window |
+| Guard active at once on press (no start-up), like Sekiro | Mashing and timing should feel like Sekiro |
+| Guard lasts 0.5 s | Example value given by me |
+| Precise also counts shortly after impact | "Pressing just after it arrives should still count" |
+| Symmetric half-window ±30 / ±60 / ±120 ms as the three levels | Clean signed-offset analysis; frame-safe at 165 Hz; to be checked in pilot play |
+| Cooldown 0.5 s after guard (v1) | Stop mashing from covering every impact; I agreed |
+| Sekiro-like shrinking window for repeated presses (v2) | I asked how Sekiro handles mashing in combos; Fextralife: window shrinks with recent presses to 0 frames, reset after 30 frames or a successful deflect, no amounts given; the factors were chosen during development |
+| Big background disc becomes the enemy's health bar | Reuse an existing visual instead of new UI |
+| Triangle with 3 × 10 energy slots; energy is also health; grey body = last point of health | Saves UI work; attacking costs defence. A square (40) or pentagon (50) was mentioned as acceptable |
+| Energy +10 precise, 0 normal, −5 hit, start 10 | So that one precise parry is enough to attack once (v1). Earlier ideas: +1 normal / +3 or +5 precise |
+| Charged attack 2 s minimum, 3 s full, full groups of 10 | Not "cheap"; a turn between defence and offence like Sekiro / *Nine Sols* |
+| Charging display: slots light one by one, a complete group glows brighter | Described in detail by me; implemented as described |
+| Hit interrupts the charge; must release before charging again | — |
+| Stagger about 3 s after a precise parry | Wind-ups are 1–2 s, so 3 s is enough time to attack |
+| Keep the original 2 s / 1 s wind-ups; use both arrow and sword | Less work than shortening wind-ups; the two wind-ups give "fast and slow" attacks |
+| Wind-up must be shorter than the gap between attacks | Otherwise the next attack is already in flight when the stagger starts |
+| Death starts a new life; block ends after a fixed number of attacks | Ending at death would give little data in the narrow condition |
+| Slow, still visible rotation of the player shape | Keep the original's moving element without a fake beat |
+| Random attacks, not fixed sequences | "Like an exam with the same questions every year": a fixed sequence would be memorised |
+| Combo strings, random intervals, stagger only after a perfect string (v2) | v1: mostly waiting, nearly every parry precise |
+| Strings of 2–6 hits; precise +2 (v3) | v2 still comfortable; +5 too generous |
+| Shorter particles (v4) | Particles piled up and got in the way of judging timing |
+| Stagger needs a string of at least 2 hits | Found in an automated test: single-hit strings brought back the waiting |
 
 ## 3. Ideas discussed but not used
 
