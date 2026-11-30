@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parry Papi</title>
+<style>
+html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+#unityContainer { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+</style>
+<script>
+  // Unity 2019.4's loader mis-sizes the picture when the browser's pixel ratio is not 1; draw at CSS pixels
+  try { Object.defineProperty(window, "devicePixelRatio", { get: function () { return 1; } }); } catch (e) {}
+  // The game is drawn on a 16:9 picture that fits the window, with black bars where the window is wider or taller. The same
+  // picture shape for everyone keeps the attack ring outside the screen as in the Windows build (on a wider window the ring's
+  // edge showed at the sides). The box is sized in real pixels, with no CSS scaling, so the mouse position matches the picture.
+  // Optional ?h=720 draws a fixed 1280x720 picture (lighter but softer) that is scaled up; the mouse position is then slightly off.
+  var q = /[?&]h=(\d+)/.exec(location.search);
+  var FIXED_H = q ? Math.max(360, Math.min(1440, parseInt(q[1], 10))) : 0;
+  function fit() {
+    var c = document.getElementById("unityContainer");
+    if (!c) return;
+    var W = window.innerWidth, H = window.innerHeight, w, h, k = 1;
+    if (FIXED_H) {
+      h = FIXED_H; w = Math.round(h * 16 / 9); k = Math.min(W / w, H / h);
+    } else {
+      var u = Math.min(W / 16, H / 9);
+      w = Math.floor(16 * u); h = Math.floor(9 * u);
+    }
+    c.style.width = w + "px";
+    c.style.height = h + "px";
+    c.style.left = Math.round((W - w * k) / 2) + "px";
+    c.style.top = Math.round((H - h * k) / 2) + "px";
+    c.style.transform = k === 1 ? "none" : "scale(" + k + ")";
+  }
+  window.addEventListener("resize", fit);
+</script>
+<script src="config.js" onerror="void 0"></script>
+<script src="%UNITY_WEBGL_LOADER_URL%"></script>
+</head>
+<body>
+<div id="unityContainer"></div>
+<script>
+  // v20: phones, tablets and the WeChat in-app browser are not supported (the game needs a keyboard and a mouse)
+  function unsupported() {
+    var ua = navigator.userAgent || '';
+    if (/[?&]force=1/.test(location.search)) { return ''; }
+    if (/MicroMessenger/i.test(ua)) { return 'wechat'; }
+    if (/Android|iPhone|iPad|iPod|Mobile|Tablet/i.test(ua) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(ua))) { return 'mobile'; }
+    return '';
+  }
+  var why = unsupported();
+  if (why) {
+    var cn = why === 'wechat' ? '請把連結複製到瀏覽器（例如 Chrome 或 Edge）打開' : '目前只支持電腦，請用有鍵盤和滑鼠的電腦打開';
+    var en = why === 'wechat' ? 'Please copy this link and open it in a browser such as Chrome or Edge.' : 'Only computers with a keyboard and a mouse are supported.';
+    document.getElementById('unityContainer').style.display = 'none';
+    var d = document.createElement('div');
+    d.style.cssText = 'position:fixed;left:0;top:0;right:0;bottom:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;color:#bbb;font-family:"Noto Serif TC","Source Han Serif TC","Songti TC","PMingLiU",serif';
+    d.innerHTML = '<div style="font-size:22px;margin-bottom:14px">' + cn + '</div><div style="font-size:16px;color:#888">' + en + '</div>';
+    document.body.appendChild(d);
+  } else {
+    fit();
+    var unityInstance = UnityLoader.instantiate("unityContainer", "%UNITY_WEBGL_BUILD_URL%");
+  }
+</script>
+</body>
+</html>

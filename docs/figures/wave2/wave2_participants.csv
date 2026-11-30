@@ -1,0 +1,17 @@
+﻿participant,order,study_rounds_done,interrupted_rounds,clean_rounds,in_figures_1_3,best_window
+P01,C,1,1,0,no,
+P02,E,6,0,6,yes,wide
+P03,B,6,0,6,yes,wide
+P04,E/F,6,0,6,yes,medium
+P05,F,6,0,6,yes,narrow
+P06,D,1,1,0,no,
+P07,C,6,1,5,yes,wide
+P08,A,1,1,0,no,
+P09,C,5,0,5,yes,
+P10,A,6,4,2,no,medium
+P11,D,6,0,6,yes,medium
+P12,B,1,0,1,no,
+P13,F,1,0,1,no,
+P14,,0,0,0,no,
+P15,F,6,0,6,yes,medium
+P16,F,4,0,4,no,narrow

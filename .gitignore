@@ -1,0 +1,62 @@
+﻿# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+# IDE
+.vs/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+# OS
+.DS_Store
+Thumbs.db
+# Build outputs
+*.apk
+*.unitypackage
+sysinfo.txt
+
+# Research mode
+/ParryLogs/
+# Copy of the original scene (baseline content, not redistributed)
+/Assets/Research/ParryResearch.unity
+/Assets/Research/ParryResearch.unity.meta
+
+# Baseline (reconstructed original game): kept only on my computer, never uploaded.
+# Everything under Assets/ is ignored except the research-mode folder.
+/Assets/*
+!/Assets/Research/
+!/Assets/Research.meta
+!/Assets/WebGLTemplates/
+!/Assets/WebGLTemplates.meta
+!/Assets/Plugins/
+/Assets/Plugins/*
+!/Assets/Plugins/WebGL/
+!/Assets/Plugins.meta
+/Packages/
+/ProjectSettings/
+
+# v8.3: game audio I supplied from my own copies; kept local, not redistributed
+Assets/StreamingAssets/research_sfx/
+Assets/StreamingAssets/research_sfx.meta
+
+# Interview transcripts and participant logs: contain participants' words, kept local, never pushed
+/访谈/
+Assets/WebAudioStore/
+Assets/WebAudioStore.meta
+Assets/Resources/webaudio_map.txt*
+Assets/WebBanksStore/
+Assets/WebBanksStore.meta
+
+# participant data split from the web downloads (never commit)
+/data/web/
+/tools/web_config.js
+# docs/poster: only make_figures.py and the poster image are included in this repository

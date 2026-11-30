@@ -1,0 +1,242 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="870" viewBox="0 0 940 870" font-family="sans-serif" font-size="11">
+<rect width="940" height="870" fill="white"/>
+<text x="20" y="24" font-size="15" font-weight="bold">每位測試者每一輪的「按鍵偏差」中位數 (ms)　Median press offset per round</text>
+<text x="20" y="42" fill="#555">縱軸：0 = 攻擊抵達瞬間；越往下 = 按得越早。一個點 = 一輪（約100次攻擊）。顏色 = 窗口檔位。　y: 0 = impact, lower = earlier</text>
+<circle cx="25" cy="58" r="5" fill="#c0392b"/><text x="34" y="62">±30 ms</text>
+<circle cx="115" cy="58" r="5" fill="#2c7fb8"/><text x="124" y="62">±60 ms</text>
+<circle cx="205" cy="58" r="5" fill="#2e8b57"/><text x="214" y="62">±120 ms</text>
+<text x="20" y="88" font-weight="bold">姜　（15 輪 rounds）</text>
+<rect x="56" y="98" width="250" height="130" fill="none" stroke="#ccc"/>
+<line x1="56" y1="107.3" x2="306" y2="107.3" stroke="#888"/>
+<text x="52" y="111.3" text-anchor="end" fill="#777">0</text>
+<line x1="56" y1="135.1" x2="306" y2="135.1" stroke="#eee"/>
+<text x="52" y="139.1" text-anchor="end" fill="#777">-30</text>
+<line x1="56" y1="163.0" x2="306" y2="163.0" stroke="#eee"/>
+<text x="52" y="167.0" text-anchor="end" fill="#777">-60</text>
+<line x1="56" y1="190.9" x2="306" y2="190.9" stroke="#eee"/>
+<text x="52" y="194.9" text-anchor="end" fill="#777">-90</text>
+<line x1="56" y1="218.7" x2="306" y2="218.7" stroke="#eee"/>
+<text x="52" y="222.7" text-anchor="end" fill="#777">-120</text>
+<polyline fill="none" stroke="#bbb" points="56.0,137.5 73.9,133.6 91.7,131.3 109.6,127.9 127.4,135.0 145.3,121.5 163.1,131.4 181.0,130.5 198.9,128.6 216.7,134.4 234.6,131.3 252.4,126.0 270.3,129.5 288.1,137.7 306.0,131.2"/>
+<circle cx="56.0" cy="137.5" r="4.5" fill="#c0392b"><title>round 1 ±30: median -33 ms, precise 40%</title></circle>
+<circle cx="73.9" cy="133.6" r="4.5" fill="#c0392b"><title>round 2 ±30: median -28 ms, precise 42%</title></circle>
+<circle cx="91.7" cy="131.3" r="4.5" fill="#c0392b"><title>round 3 ±30: median -26 ms, precise 42%</title></circle>
+<circle cx="109.6" cy="127.9" r="4.5" fill="#c0392b"><title>round 4 ±30: median -22 ms, precise 51%</title></circle>
+<circle cx="127.4" cy="135.0" r="4.5" fill="#c0392b"><title>round 5 ±30: median -30 ms, precise 46%</title></circle>
+<circle cx="145.3" cy="121.5" r="4.5" fill="#c0392b"><title>round 6 ±30: median -15 ms, precise 51%</title></circle>
+<circle cx="163.1" cy="131.4" r="4.5" fill="#c0392b"><title>round 7 ±30: median -26 ms, precise 48%</title></circle>
+<circle cx="181.0" cy="130.5" r="4.5" fill="#c0392b"><title>round 8 ±30: median -25 ms, precise 47%</title></circle>
+<circle cx="198.9" cy="128.6" r="4.5" fill="#c0392b"><title>round 9 ±30: median -23 ms, precise 42%</title></circle>
+<circle cx="216.7" cy="134.4" r="4.5" fill="#c0392b"><title>round 10 ±30: median -29 ms, precise 44%</title></circle>
+<circle cx="234.6" cy="131.3" r="4.5" fill="#c0392b"><title>round 11 ±30: median -26 ms, precise 43%</title></circle>
+<circle cx="252.4" cy="126.0" r="4.5" fill="#c0392b"><title>round 12 ±30: median -20 ms, precise 42%</title></circle>
+<circle cx="270.3" cy="129.5" r="4.5" fill="#c0392b"><title>round 13 ±30: median -24 ms, precise 45%</title></circle>
+<circle cx="288.1" cy="137.7" r="4.5" fill="#2e8b57"><title>round 14 ±120: median -33 ms, precise 68%</title></circle>
+<circle cx="306.0" cy="131.2" r="4.5" fill="#c0392b"><title>round 15 ±30: median -26 ms, precise 40%</title></circle>
+<text x="181.0" y="244" text-anchor="middle" fill="#777">第幾輪 round (1→15)</text>
+<text x="320" y="88" font-weight="bold">金　（12 輪 rounds）</text>
+<rect x="356" y="98" width="250" height="130" fill="none" stroke="#ccc"/>
+<line x1="356" y1="107.3" x2="606" y2="107.3" stroke="#888"/>
+<text x="352" y="111.3" text-anchor="end" fill="#777">0</text>
+<line x1="356" y1="135.1" x2="606" y2="135.1" stroke="#eee"/>
+<text x="352" y="139.1" text-anchor="end" fill="#777">-30</text>
+<line x1="356" y1="163.0" x2="606" y2="163.0" stroke="#eee"/>
+<text x="352" y="167.0" text-anchor="end" fill="#777">-60</text>
+<line x1="356" y1="190.9" x2="606" y2="190.9" stroke="#eee"/>
+<text x="352" y="194.9" text-anchor="end" fill="#777">-90</text>
+<line x1="356" y1="218.7" x2="606" y2="218.7" stroke="#eee"/>
+<text x="352" y="222.7" text-anchor="end" fill="#777">-120</text>
+<polyline fill="none" stroke="#bbb" points="356.0,134.3 378.7,110.0 401.5,123.8 424.2,119.8 446.9,115.2 469.6,119.5 492.4,115.2 515.1,117.7 537.8,141.3 560.5,147.4 583.3,152.1 606.0,140.0"/>
+<circle cx="356.0" cy="134.3" r="4.5" fill="#c0392b"><title>round 1 ±30: median -29 ms, precise 33%</title></circle>
+<circle cx="378.7" cy="110.0" r="4.5" fill="#c0392b"><title>round 2 ±30: median -3 ms, precise 61%</title></circle>
+<circle cx="401.5" cy="123.8" r="4.5" fill="#c0392b"><title>round 3 ±30: median -18 ms, precise 55%</title></circle>
+<circle cx="424.2" cy="119.8" r="4.5" fill="#c0392b"><title>round 4 ±30: median -13 ms, precise 53%</title></circle>
+<circle cx="446.9" cy="115.2" r="4.5" fill="#c0392b"><title>round 5 ±30: median -8 ms, precise 63%</title></circle>
+<circle cx="469.6" cy="119.5" r="4.5" fill="#c0392b"><title>round 6 ±30: median -13 ms, precise 56%</title></circle>
+<circle cx="492.4" cy="115.2" r="4.5" fill="#c0392b"><title>round 7 ±30: median -9 ms, precise 56%</title></circle>
+<circle cx="515.1" cy="117.7" r="4.5" fill="#2c7fb8"><title>round 8 ±60: median -11 ms, precise 69%</title></circle>
+<circle cx="537.8" cy="141.3" r="4.5" fill="#2e8b57"><title>round 9 ±120: median -37 ms, precise 83%</title></circle>
+<circle cx="560.5" cy="147.4" r="4.5" fill="#2c7fb8"><title>round 10 ±60: median -43 ms, precise 58%</title></circle>
+<circle cx="583.3" cy="152.1" r="4.5" fill="#2e8b57"><title>round 11 ±120: median -48 ms, precise 89%</title></circle>
+<circle cx="606.0" cy="140.0" r="4.5" fill="#2e8b57"><title>round 12 ±120: median -35 ms, precise 95%</title></circle>
+<text x="481.0" y="244" text-anchor="middle" fill="#777">第幾輪 round (1→12)</text>
+<text x="620" y="88" font-weight="bold">xu　（8 輪 rounds）</text>
+<rect x="656" y="98" width="250" height="130" fill="none" stroke="#ccc"/>
+<line x1="656" y1="107.3" x2="906" y2="107.3" stroke="#888"/>
+<text x="652" y="111.3" text-anchor="end" fill="#777">0</text>
+<line x1="656" y1="135.1" x2="906" y2="135.1" stroke="#eee"/>
+<text x="652" y="139.1" text-anchor="end" fill="#777">-30</text>
+<line x1="656" y1="163.0" x2="906" y2="163.0" stroke="#eee"/>
+<text x="652" y="167.0" text-anchor="end" fill="#777">-60</text>
+<line x1="656" y1="190.9" x2="906" y2="190.9" stroke="#eee"/>
+<text x="652" y="194.9" text-anchor="end" fill="#777">-90</text>
+<line x1="656" y1="218.7" x2="906" y2="218.7" stroke="#eee"/>
+<text x="652" y="222.7" text-anchor="end" fill="#777">-120</text>
+<polyline fill="none" stroke="#bbb" points="656.0,214.5 691.7,198.6 727.4,115.0 763.1,114.4 798.9,128.0 834.6,134.5 870.3,109.5 906.0,124.1"/>
+<circle cx="656.0" cy="214.5" r="4.5" fill="#2e8b57"><title>round 1 ±120: median -115 ms, precise 35%</title></circle>
+<circle cx="691.7" cy="198.6" r="4.5" fill="#2e8b57"><title>round 2 ±120: median -98 ms, precise 55%</title></circle>
+<circle cx="727.4" cy="115.0" r="4.5" fill="#2c7fb8"><title>round 3 ±60: median -8 ms, precise 69%</title></circle>
+<circle cx="763.1" cy="114.4" r="4.5" fill="#2c7fb8"><title>round 4 ±60: median -8 ms, precise 62%</title></circle>
+<circle cx="798.9" cy="128.0" r="4.5" fill="#2c7fb8"><title>round 5 ±60: median -22 ms, precise 60%</title></circle>
+<circle cx="834.6" cy="134.5" r="4.5" fill="#c0392b"><title>round 6 ±30: median -29 ms, precise 40%</title></circle>
+<circle cx="870.3" cy="109.5" r="4.5" fill="#2c7fb8"><title>round 7 ±60: median -2 ms, precise 78%</title></circle>
+<circle cx="906.0" cy="124.1" r="4.5" fill="#2c7fb8"><title>round 8 ±60: median -18 ms, precise 64%</title></circle>
+<text x="781.0" y="244" text-anchor="middle" fill="#777">第幾輪 round (1→8)</text>
+<text x="20" y="278" font-weight="bold">润　（5 輪 rounds）</text>
+<rect x="56" y="288" width="250" height="130" fill="none" stroke="#ccc"/>
+<line x1="56" y1="297.3" x2="306" y2="297.3" stroke="#888"/>
+<text x="52" y="301.3" text-anchor="end" fill="#777">0</text>
+<line x1="56" y1="325.1" x2="306" y2="325.1" stroke="#eee"/>
+<text x="52" y="329.1" text-anchor="end" fill="#777">-30</text>
+<line x1="56" y1="353.0" x2="306" y2="353.0" stroke="#eee"/>
+<text x="52" y="357.0" text-anchor="end" fill="#777">-60</text>
+<line x1="56" y1="380.9" x2="306" y2="380.9" stroke="#eee"/>
+<text x="52" y="384.9" text-anchor="end" fill="#777">-90</text>
+<line x1="56" y1="408.7" x2="306" y2="408.7" stroke="#eee"/>
+<text x="52" y="412.7" text-anchor="end" fill="#777">-120</text>
+<polyline fill="none" stroke="#bbb" points="56.0,358.5 118.5,328.8 181.0,323.1 243.5,325.1 306.0,318.0"/>
+<circle cx="56.0" cy="358.5" r="4.5" fill="#c0392b"><title>round 1 ±30: median -66 ms, precise 28%</title></circle>
+<circle cx="118.5" cy="328.8" r="4.5" fill="#c0392b"><title>round 2 ±30: median -34 ms, precise 40%</title></circle>
+<circle cx="181.0" cy="323.1" r="4.5" fill="#c0392b"><title>round 3 ±30: median -28 ms, precise 47%</title></circle>
+<circle cx="243.5" cy="325.1" r="4.5" fill="#c0392b"><title>round 4 ±30: median -30 ms, precise 33%</title></circle>
+<circle cx="306.0" cy="318.0" r="4.5" fill="#c0392b"><title>round 5 ±30: median -22 ms, precise 46%</title></circle>
+<text x="181.0" y="434" text-anchor="middle" fill="#777">第幾輪 round (1→5)</text>
+<text x="320" y="278" font-weight="bold">自测　（4 輪 rounds）</text>
+<rect x="356" y="288" width="250" height="130" fill="none" stroke="#ccc"/>
+<line x1="356" y1="297.3" x2="606" y2="297.3" stroke="#888"/>
+<text x="352" y="301.3" text-anchor="end" fill="#777">0</text>
+<line x1="356" y1="325.1" x2="606" y2="325.1" stroke="#eee"/>
+<text x="352" y="329.1" text-anchor="end" fill="#777">-30</text>
+<line x1="356" y1="353.0" x2="606" y2="353.0" stroke="#eee"/>
+<text x="352" y="357.0" text-anchor="end" fill="#777">-60</text>
+<line x1="356" y1="380.9" x2="606" y2="380.9" stroke="#eee"/>
+<text x="352" y="384.9" text-anchor="end" fill="#777">-90</text>
+<line x1="356" y1="408.7" x2="606" y2="408.7" stroke="#eee"/>
+<text x="352" y="412.7" text-anchor="end" fill="#777">-120</text>
+<polyline fill="none" stroke="#bbb" points="356.0,304.4 439.3,307.2 522.7,330.1 606.0,342.2"/>
+<circle cx="356.0" cy="304.4" r="4.5" fill="#2c7fb8"><title>round 1 ±60: median -8 ms, precise 77%</title></circle>
+<circle cx="439.3" cy="307.2" r="4.5" fill="#2c7fb8"><title>round 2 ±60: median -11 ms, precise 67%</title></circle>
+<circle cx="522.7" cy="330.1" r="4.5" fill="#2c7fb8"><title>round 3 ±60: median -35 ms, precise 57%</title></circle>
+<circle cx="606.0" cy="342.2" r="4.5" fill="#c0392b"><title>round 4 ±30: median -48 ms, precise 39%</title></circle>
+<text x="481.0" y="434" text-anchor="middle" fill="#777">第幾輪 round (1→4)</text>
+<text x="620" y="278" font-weight="bold">硕哥　（4 輪 rounds）</text>
+<rect x="656" y="288" width="250" height="130" fill="none" stroke="#ccc"/>
+<line x1="656" y1="297.3" x2="906" y2="297.3" stroke="#888"/>
+<text x="652" y="301.3" text-anchor="end" fill="#777">0</text>
+<line x1="656" y1="325.1" x2="906" y2="325.1" stroke="#eee"/>
+<text x="652" y="329.1" text-anchor="end" fill="#777">-30</text>
+<line x1="656" y1="353.0" x2="906" y2="353.0" stroke="#eee"/>
+<text x="652" y="357.0" text-anchor="end" fill="#777">-60</text>
+<line x1="656" y1="380.9" x2="906" y2="380.9" stroke="#eee"/>
+<text x="652" y="384.9" text-anchor="end" fill="#777">-90</text>
+<line x1="656" y1="408.7" x2="906" y2="408.7" stroke="#eee"/>
+<text x="652" y="412.7" text-anchor="end" fill="#777">-120</text>
+<polyline fill="none" stroke="#bbb" points="656.0,320.7 739.3,328.0 822.7,330.6 906.0,325.6"/>
+<circle cx="656.0" cy="320.7" r="4.5" fill="#2c7fb8"><title>round 1 ±60: median -25 ms, precise 55%</title></circle>
+<circle cx="739.3" cy="328.0" r="4.5" fill="#c0392b"><title>round 2 ±30: median -33 ms, precise 37%</title></circle>
+<circle cx="822.7" cy="330.6" r="4.5" fill="#c0392b"><title>round 3 ±30: median -36 ms, precise 39%</title></circle>
+<circle cx="906.0" cy="325.6" r="4.5" fill="#c0392b"><title>round 4 ±30: median -30 ms, precise 43%</title></circle>
+<text x="781.0" y="434" text-anchor="middle" fill="#777">第幾輪 round (1→4)</text>
+<text x="20" y="468" font-weight="bold">Sean　（3 輪 rounds）</text>
+<rect x="56" y="478" width="250" height="130" fill="none" stroke="#ccc"/>
+<line x1="56" y1="487.3" x2="306" y2="487.3" stroke="#888"/>
+<text x="52" y="491.3" text-anchor="end" fill="#777">0</text>
+<line x1="56" y1="515.1" x2="306" y2="515.1" stroke="#eee"/>
+<text x="52" y="519.1" text-anchor="end" fill="#777">-30</text>
+<line x1="56" y1="543.0" x2="306" y2="543.0" stroke="#eee"/>
+<text x="52" y="547.0" text-anchor="end" fill="#777">-60</text>
+<line x1="56" y1="570.9" x2="306" y2="570.9" stroke="#eee"/>
+<text x="52" y="574.9" text-anchor="end" fill="#777">-90</text>
+<line x1="56" y1="598.7" x2="306" y2="598.7" stroke="#eee"/>
+<text x="52" y="602.7" text-anchor="end" fill="#777">-120</text>
+<polyline fill="none" stroke="#bbb" points="56.0,521.9 181.0,524.7 306.0,515.5"/>
+<circle cx="56.0" cy="521.9" r="4.5" fill="#2c7fb8"><title>round 1 ±60: median -37 ms, precise 57%</title></circle>
+<circle cx="181.0" cy="524.7" r="4.5" fill="#c0392b"><title>round 2 ±30: median -40 ms, precise 39%</title></circle>
+<circle cx="306.0" cy="515.5" r="4.5" fill="#2e8b57"><title>round 3 ±120: median -30 ms, precise 69%</title></circle>
+<text x="181.0" y="624" text-anchor="middle" fill="#777">第幾輪 round (1→3)</text>
+<text x="320" y="468" font-weight="bold">alex　（3 輪 rounds）</text>
+<rect x="356" y="478" width="250" height="130" fill="none" stroke="#ccc"/>
+<line x1="356" y1="487.3" x2="606" y2="487.3" stroke="#888"/>
+<text x="352" y="491.3" text-anchor="end" fill="#777">0</text>
+<line x1="356" y1="515.1" x2="606" y2="515.1" stroke="#eee"/>
+<text x="352" y="519.1" text-anchor="end" fill="#777">-30</text>
+<line x1="356" y1="543.0" x2="606" y2="543.0" stroke="#eee"/>
+<text x="352" y="547.0" text-anchor="end" fill="#777">-60</text>
+<line x1="356" y1="570.9" x2="606" y2="570.9" stroke="#eee"/>
+<text x="352" y="574.9" text-anchor="end" fill="#777">-90</text>
+<line x1="356" y1="598.7" x2="606" y2="598.7" stroke="#eee"/>
+<text x="352" y="602.7" text-anchor="end" fill="#777">-120</text>
+<polyline fill="none" stroke="#bbb" points="356.0,516.7 481.0,506.1 606.0,511.8"/>
+<circle cx="356.0" cy="516.7" r="4.5" fill="#c0392b"><title>round 1 ±30: median -32 ms, precise 41%</title></circle>
+<circle cx="481.0" cy="506.1" r="4.5" fill="#2c7fb8"><title>round 2 ±60: median -20 ms, precise 64%</title></circle>
+<circle cx="606.0" cy="511.8" r="4.5" fill="#2e8b57"><title>round 3 ±120: median -26 ms, precise 78%</title></circle>
+<text x="481.0" y="624" text-anchor="middle" fill="#777">第幾輪 round (1→3)</text>
+<text x="620" y="468" font-weight="bold">Wzk　（3 輪 rounds）</text>
+<rect x="656" y="478" width="250" height="130" fill="none" stroke="#ccc"/>
+<line x1="656" y1="487.3" x2="906" y2="487.3" stroke="#888"/>
+<text x="652" y="491.3" text-anchor="end" fill="#777">0</text>
+<line x1="656" y1="515.1" x2="906" y2="515.1" stroke="#eee"/>
+<text x="652" y="519.1" text-anchor="end" fill="#777">-30</text>
+<line x1="656" y1="543.0" x2="906" y2="543.0" stroke="#eee"/>
+<text x="652" y="547.0" text-anchor="end" fill="#777">-60</text>
+<line x1="656" y1="570.9" x2="906" y2="570.9" stroke="#eee"/>
+<text x="652" y="574.9" text-anchor="end" fill="#777">-90</text>
+<line x1="656" y1="598.7" x2="906" y2="598.7" stroke="#eee"/>
+<text x="652" y="602.7" text-anchor="end" fill="#777">-120</text>
+<polyline fill="none" stroke="#bbb" points="656.0,521.4 781.0,519.7 906.0,516.7"/>
+<circle cx="656.0" cy="521.4" r="4.5" fill="#2c7fb8"><title>round 1 ±60: median -37 ms, precise 54%</title></circle>
+<circle cx="781.0" cy="519.7" r="4.5" fill="#c0392b"><title>round 2 ±30: median -35 ms, precise 35%</title></circle>
+<circle cx="906.0" cy="516.7" r="4.5" fill="#c0392b"><title>round 3 ±30: median -32 ms, precise 34%</title></circle>
+<text x="781.0" y="624" text-anchor="middle" fill="#777">第幾輪 round (1→3)</text>
+<text x="20" y="658" font-weight="bold">P098　（3 輪 rounds）</text>
+<rect x="56" y="668" width="250" height="130" fill="none" stroke="#ccc"/>
+<line x1="56" y1="677.3" x2="306" y2="677.3" stroke="#888"/>
+<text x="52" y="681.3" text-anchor="end" fill="#777">0</text>
+<line x1="56" y1="705.1" x2="306" y2="705.1" stroke="#eee"/>
+<text x="52" y="709.1" text-anchor="end" fill="#777">-30</text>
+<line x1="56" y1="733.0" x2="306" y2="733.0" stroke="#eee"/>
+<text x="52" y="737.0" text-anchor="end" fill="#777">-60</text>
+<line x1="56" y1="760.9" x2="306" y2="760.9" stroke="#eee"/>
+<text x="52" y="764.9" text-anchor="end" fill="#777">-90</text>
+<line x1="56" y1="788.7" x2="306" y2="788.7" stroke="#eee"/>
+<text x="52" y="792.7" text-anchor="end" fill="#777">-120</text>
+<polyline fill="none" stroke="#bbb" points="56.0,707.1 181.0,711.9 306.0,720.0"/>
+<circle cx="56.0" cy="707.1" r="4.5" fill="#2c7fb8"><title>round 1 ±60: median -32 ms, precise 59%</title></circle>
+<circle cx="181.0" cy="711.9" r="4.5" fill="#c0392b"><title>round 2 ±30: median -37 ms, precise 17%</title></circle>
+<circle cx="306.0" cy="720.0" r="4.5" fill="#2e8b57"><title>round 3 ±120: median -46 ms, precise 58%</title></circle>
+<text x="181.0" y="814" text-anchor="middle" fill="#777">第幾輪 round (1→3)</text>
+<text x="320" y="658" font-weight="bold">lanyu　（3 輪 rounds）</text>
+<rect x="356" y="668" width="250" height="130" fill="none" stroke="#ccc"/>
+<line x1="356" y1="677.3" x2="606" y2="677.3" stroke="#888"/>
+<text x="352" y="681.3" text-anchor="end" fill="#777">0</text>
+<line x1="356" y1="705.1" x2="606" y2="705.1" stroke="#eee"/>
+<text x="352" y="709.1" text-anchor="end" fill="#777">-30</text>
+<line x1="356" y1="733.0" x2="606" y2="733.0" stroke="#eee"/>
+<text x="352" y="737.0" text-anchor="end" fill="#777">-60</text>
+<line x1="356" y1="760.9" x2="606" y2="760.9" stroke="#eee"/>
+<text x="352" y="764.9" text-anchor="end" fill="#777">-90</text>
+<line x1="356" y1="788.7" x2="606" y2="788.7" stroke="#eee"/>
+<text x="352" y="792.7" text-anchor="end" fill="#777">-120</text>
+<polyline fill="none" stroke="#bbb" points="356.0,712.4 481.0,693.4 606.0,702.0"/>
+<circle cx="356.0" cy="712.4" r="4.5" fill="#2c7fb8"><title>round 1 ±60: median -38 ms, precise 52%</title></circle>
+<circle cx="481.0" cy="693.4" r="4.5" fill="#2e8b57"><title>round 2 ±120: median -17 ms, precise 75%</title></circle>
+<circle cx="606.0" cy="702.0" r="4.5" fill="#c0392b"><title>round 3 ±30: median -27 ms, precise 46%</title></circle>
+<text x="481.0" y="814" text-anchor="middle" fill="#777">第幾輪 round (1→3)</text>
+<text x="620" y="658" font-weight="bold">yyzz　（3 輪 rounds）</text>
+<rect x="656" y="668" width="250" height="130" fill="none" stroke="#ccc"/>
+<line x1="656" y1="677.3" x2="906" y2="677.3" stroke="#888"/>
+<text x="652" y="681.3" text-anchor="end" fill="#777">0</text>
+<line x1="656" y1="705.1" x2="906" y2="705.1" stroke="#eee"/>
+<text x="652" y="709.1" text-anchor="end" fill="#777">-30</text>
+<line x1="656" y1="733.0" x2="906" y2="733.0" stroke="#eee"/>
+<text x="652" y="737.0" text-anchor="end" fill="#777">-60</text>
+<line x1="656" y1="760.9" x2="906" y2="760.9" stroke="#eee"/>
+<text x="652" y="764.9" text-anchor="end" fill="#777">-90</text>
+<line x1="656" y1="788.7" x2="906" y2="788.7" stroke="#eee"/>
+<text x="652" y="792.7" text-anchor="end" fill="#777">-120</text>
+<polyline fill="none" stroke="#bbb" points="656.0,739.7 781.0,696.8 906.0,692.8"/>
+<circle cx="656.0" cy="739.7" r="4.5" fill="#2e8b57"><title>round 1 ±120: median -67 ms, precise 62%</title></circle>
+<circle cx="781.0" cy="696.8" r="4.5" fill="#2c7fb8"><title>round 2 ±60: median -21 ms, precise 63%</title></circle>
+<circle cx="906.0" cy="692.8" r="4.5" fill="#c0392b"><title>round 3 ±30: median -17 ms, precise 41%</title></circle>
+<text x="781.0" y="814" text-anchor="middle" fill="#777">第幾輪 round (1→3)</text>
+</svg>
