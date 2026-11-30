@@ -59,14 +59,14 @@ All in the first round of tuning unless noted. Playable builds of every version 
 
 ## 3. Ideas discussed but not used
 
-| Idea | By | Why not used |
-|---|---|---|
-| Attack interval 0.75 ± 0.25 s with a short wind-up | A | Needed wind-ups under 0.5 s: would change the original 2 s sound and ring; replaced by keeping the 2 s wind-up |
-| Normal parry +1 energy, precise +3 or +5 | A | Too slow to reach the 10 needed for one attack; changed by me to +10 / 0 |
-| Start with 20 energy | A | 10 chosen (either was acceptable to me) |
-| 40 or 50 energy (square or pentagon) | A | 30 kept; more would add too much tolerance and damage |
-| Posture meter (Sekiro) as the stagger trigger | C | More work and another display; "perfect string" chosen instead |
-| Window tightening on repeated presses together with a cooldown | A | Cooldown dropped in v2 because fast strings became impossible |
+| Idea | Why not used |
+|---|---|
+| Attack interval 0.75 ± 0.25 s with a short wind-up | Needed wind-ups under 0.5 s: would change the original 2 s sound and ring; replaced by keeping the 2 s wind-up |
+| Normal parry +1 energy, precise +3 or +5 | Too slow to reach the 10 needed for one attack; changed by me to +10 / 0 |
+| Start with 20 energy | 10 chosen (either was acceptable to me) |
+| 40 or 50 energy (square or pentagon) | 30 kept; more would add too much tolerance and damage |
+| Posture meter (Sekiro) as the stagger trigger | More work and another display; "perfect string" chosen instead |
+| Window tightening on repeated presses together with a cooldown | Cooldown dropped in v2 because fast strings became impossible |
 | Separate reward-structure conditions (no reward / resource / resource + stagger) | another AI, discussed with A | Would replace the research question; moved to future work |
 
 ## 4. Still open
@@ -76,4 +76,4 @@ All in the first round of tuning unless noted. Playable builds of every version 
 
 ## 5. v5
 
-All parameters as v4. Added: `continuousWindup` (off by default; menu key W), `windupMin` 0.5 s, `windupMax` 2 s. Proposed by **A** (wind-ups spread over a range, so that press timing can be plotted against wind-up); the sound solution (start the original recording part-way so it still ends at impact) and the range split (sword sound up to 1 s) by **C**.
+All parameters as v4. Added: `continuousWindup` (off by default; menu key W), `windupMin` 0.5 s, `windupMax` 2 s. Wind-ups are spread over a range so that press timing can be plotted against wind-up; the original recording starts part-way so that it still ends at the impact (sword sound up to 1 s).
