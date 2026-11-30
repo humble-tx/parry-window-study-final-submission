@@ -27,7 +27,7 @@ Time is limited. Each extra mechanic adds code, tests, tutorial steps and analys
 
 ## 2. Distinct outcome feedback (P, A)
 
-- **Sound**: normal and precise parries currently play the same sound. Target: normal = dull "dang", precise = bright, ringing "ding" (like *Sekiro*'s deflect against block). Use the audition tool (item 11) to pick or layer sounds from the original bank. If nothing fits, make a new sound and record it in `provenance.md`. *Sekiro*'s files are **not** extracted (licence; not needed): I can compare by listening in the game or in public videos.
+- **Sound**: normal and precise parries currently play the same sound. Target: normal = dull "dang", precise = bright, ringing "ding" (like *Sekiro*'s deflect against block). Use the audition tool (item 11) to pick or layer sounds from the original bank. If nothing fits, make a new sound. *Sekiro*'s files are **not** extracted (licence; not needed): I can compare by listening in the game or in public videos.
 - **Hit particles**: black particles vanish on the black disc. Try a difference (invert) blend: black on white, white on black (A). Fall back to dark red if it looks wrong.
 - No early/late indicator (it would change how timing is learned).
 
