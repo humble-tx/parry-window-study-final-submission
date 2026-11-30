@@ -18,12 +18,12 @@ Files / commits:
 
 ### Stage 1  (start: reconstructing the original)
 What I did: Started practical work. Reconstructed the free game *Sword Zen* (劍入禪境, Global Game Jam 2021) into a Unity project with AssetRipper; kept a copy as an untouched baseline and made `ParryPapi` as the working project. Initialised Git.
-What I observed / decided: The project is adapted from this existing game by other authors, so the thesis must separate their work from mine (`provenance.md`).
+What I observed / decided: The project is adapted from this existing game by other authors, so the thesis must separate their work from mine.
 Next: Decide the research direction and build a version that can log key presses.
 Files / commits: `c33d26f` (README and .gitignore only).
 
 ### Stage 2  (research direction and design)
-What I did: Settled the direction: how the duration of the parry window changes the way a player learns to parry. Wrote the project scaffold (README, provenance, protocol, decision log) and a draft of the research questions.
+What I did: Settled the direction: how the duration of the parry window changes the way a player learns to parry. Wrote the project scaffold (README, protocol, decision log) and a draft of the research questions.
 What I observed / decided: Vary the parry window duration only; reward held constant; test single parries, not chains; log every key press, not only the result; audio-visual cues and rhythm kept as part of the baseline. Added a secondary question on self-reported satisfaction and frustration.
 Next: Build the research mode.
 Files / commits: `bd17a32`; `decisions.md`.

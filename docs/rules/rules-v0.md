@@ -1,6 +1,6 @@
 # Original game *Sword Zen*: rules relevant to this study (version v0)
 
-**Not my work.** *Sword Zen* (劍入禪境) by Zitao Ye (叶梓涛) and Xichen Shen (沈希辰), made in 48 hours at the 2021 Global Game Jam (NExT Studios site) and released free on itch.io, belongs to its authors (earlier notes in this project called it *Finding*; see [../provenance.md](../provenance.md)). This file describes only the parts of it that research mode replaces or reuses, as a baseline for the later versions. It is not a full design document of the game. Every rule below was checked in the reconstructed code: `Assets/Scripts/Assembly-CSharp/TickTimeline.cs`, `BreathManager.cs` and `VisualManager.cs`, with the values stored in the scene `Assets/SAMURAI.unity`. Those files are kept only on my computer.
+**Not my work.** *Sword Zen* (劍入禪境) by Zitao Ye (叶梓涛) and Xichen Shen (沈希辰), made in 48 hours at the 2021 Global Game Jam (NExT Studios site) and released free on itch.io, belongs to its authors (earlier notes in this project called it *Finding*; see the thesis). This file describes only the parts of it that research mode replaces or reuses, as a baseline for the later versions. It is not a full design document of the game. Every rule below was checked in the reconstructed code: `Assets/Scripts/Assembly-CSharp/TickTimeline.cs`, `BreathManager.cs` and `VisualManager.cs`, with the values stored in the scene `Assets/SAMURAI.unity`. Those files are kept only on my computer.
 
 Each section ends with what research mode does instead. Research mode's own rules: `rules-v1.md` onwards.
 
@@ -10,7 +10,7 @@ The player breathes on Space (hold to breathe in, release to breathe out, about 
 
 ## What the authors intended (their own words)
 
-These come from the authors' own pages and are not rules; they matter for how the rules below should be read. Sources are listed in [../provenance.md](../provenance.md).
+These come from the authors' own pages and are not rules; they matter for how the rules below should be read.
 
 - A "sound action zen-like" game: the authors ask players to wear headphones and sometimes close their eyes. Ye sums up its core as a breathing parameter driving the sound (Wwise RTPC), so that "a well-controlled breath sharpens perception".
 - **The rings were added late to make it playable.** Ye's post-mortem notes that when the basic play was ready on the second night it was far too hard, until Xichen suggested adding some visual cues. So the game was designed to be played by ear, and the visual rings came later to lower the difficulty.

@@ -3,7 +3,7 @@
 MSc Computing in the Creative Industries, Creative Computing Institute, UAL — 25/26 Creative Computing Final Project (IU000293).
 Xu Tian · Supervisor: Marysia Tańska
 
-The project adds a *research mode* to a reconstruction of the free Global Game Jam 2021 game *Sword Zen* (劍入禪境, Zitao Ye and Xichen Shen). The original game's art, audio and middleware are not included (see [docs/provenance.md](docs/provenance.md)). The original authors were informed and support the project.
+The project adds a *research mode* to a reconstruction of the free Global Game Jam 2021 game *Sword Zen* (劍入禪境, Zitao Ye and Xichen Shen). The original game's art, audio and middleware are not included. The original authors were informed and support the project.
 
 Play the study build in a browser on a computer: https://parrywindowstudy.itch.io/parrypapi (password-protected; the password is given in the Moodle submission).
 

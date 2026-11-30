@@ -75,7 +75,7 @@ For comparison, the original game: one judgement only, ±150 ms around impact (3
 | Attack released | Attack sound | Original particles (10 s); they pile up over several events |
 | Enemy health | — | Background disc: smaller and lighter as health falls (original mapping) |
 
-Kept from the original: rings and their shrinking curve, wind-up times, all sounds and music, particle prefabs and their lifetimes, background disc. New: everything else above. See [../provenance.md](../provenance.md).
+Kept from the original: rings and their shrinking curve, wind-up times, all sounds and music, particle prefabs and their lifetimes, background disc. New: everything else above.
 
 ## Measurement
 
